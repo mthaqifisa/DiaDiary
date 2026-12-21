@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mthaqifisa.github.io/DiaDiary/sitemap.xml

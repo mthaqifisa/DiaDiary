@@ -305,3 +305,7 @@ section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
   .facts div { grid-template-columns: 1fr; gap: 0.2rem; }
   .facts { padding-inline: 1.15rem; }
 }
+
+.contact-card { text-decoration: none; color: var(--ink); }
+.contact-card:hover strong { text-decoration: underline; }
+.contact-card .muted { display: block; margin-top: 0.15rem; font-size: var(--t-small); }
