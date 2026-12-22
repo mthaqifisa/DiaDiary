@@ -15,146 +15,134 @@
   <meta property="og:title" content="DiaDiary: to-dos, plans, journal and notes on your iPhone">
   <meta property="og:description" content="Type it or say it. DiaDiary works out where it goes, and everything stays on your iPhone.">
   <meta property="og:url" content="https://mthaqifisa.github.io/DiaDiary/">
-  <meta property="og:image" content="https://mthaqifisa.github.io/DiaDiary/assets/img/og.jpg">
+  <meta property="og:image" content="https://mthaqifisa.github.io/DiaDiary/assets/img/share-bookstore.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A woman in a bookstore smiles at her phone, with the DiaDiary Home screen shown large beside her.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="DiaDiary: to-dos, plans, journal and notes on your iPhone">
   <meta name="twitter:description" content="Type it or say it. DiaDiary works out where it goes, and everything stays on your iPhone.">
-  <meta name="twitter:image" content="https://mthaqifisa.github.io/DiaDiary/assets/img/og.jpg">
+  <meta name="twitter:image" content="https://mthaqifisa.github.io/DiaDiary/assets/img/share-bookstore.jpg">
   <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="./" aria-label="DiaDiary home">
-        <img src="assets/img/icon-256.png" alt="" width="34" height="34">
-      </a>
-      <nav class="nav" aria-label="Site">
-        <a href="#say">Say anything</a>
-        <a href="#privacy">Privacy</a>
-        <a href="support/">Support</a>
-      </nav>
-    </div>
+  <header class="bar" id="bar">
+    <a class="brand" href="./" aria-label="DiaDiary home"><img src="assets/img/icon-256.png" alt="" width="34" height="34"></a>
+    <nav aria-label="Site">
+      <a href="#say">Say anything</a>
+      <a href="#inside">Inside</a>
+      <a href="#privacy">Privacy</a>
+      <a href="support/">Support</a>
+    </nav>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap">
-        <div>
-          <picture class="wordmark">
-            <source srcset="assets/img/wordmark-light.svg" media="(prefers-color-scheme: dark)">
-            <img src="assets/img/wordmark-ink.svg" alt="DiaDiary" width="776" height="203">
-          </picture>
+    <section class="opening" id="opening" aria-labelledby="hero-title">
+      <div class="opening-frame">
+        <video id="hero-film" muted loop playsinline autoplay poster="assets/media/film-hero.jpg" aria-label="A woman in a bookstore compares paper journals, then smiles at her phone."><source src="assets/media/film-hero.mp4" type="video/mp4"></video>
+        <div class="opening-copy">
+          <img class="opening-mark" src="assets/img/wordmark-light.svg" alt="DiaDiary" width="776" height="203">
           <h1 id="hero-title">Your day, written down for you.</h1>
-          <p class="lead">To-dos, plans, a journal that fills itself in, and notes, in one iPhone app. Type it or just say it. Nothing leaves your iPhone.</p>
-          <div class="actions">
-            <a class="button primary" aria-disabled="true" role="link">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.5Z"/></svg>
-              App Store soon
-            </a>
-            <a class="button glass" href="https://www.instagram.com/dia.diary.app/" rel="me noopener" target="_blank">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>
-              Follow @dia.diary.app
-            </a>
+          <p>To-dos, plans, a journal that fills itself in, and notes. One iPhone app.</p>
+          <div class="opening-actions">
+            <button type="button" class="pill solid" id="watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.5.8l10-6.8a1 1 0 0 0 0-1.6l-10-6.8A1 1 0 0 0 8 5.2Z"/></svg>Watch the film</button>
+            <span class="pill clear"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.5Z"/></svg>Coming to the App Store</span>
           </div>
-          <p class="note">For iPhone 12 and newer, iOS 26. English and Bahasa Melayu.</p>
-        </div>
-        <div class="phone">
-          <picture>
-            <source srcset="assets/img/home-dark.jpg" media="(prefers-color-scheme: dark)">
-            <img src="assets/img/home-light.jpg" width="1200" height="2607"
-                 alt="DiaDiary Home: a greeting, buttons for To-do, Planner, Journal and Notes, today at a glance, cards for each section and a Say anything button.">
-          </picture>
         </div>
       </div>
     </section>
 
-    <section class="say" id="say" aria-labelledby="say-title">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 id="say-title">Say anything. It works out where it goes.</h2>
-          <p>Tap Say anything on Home and talk the way you would to a friend. DiaDiary turns it into text on your iPhone, picks the section, fills in the details, and shows you before it saves.</p>
+    <section class="speak" id="say" aria-labelledby="say-title">
+      <div class="speak-pin">
+        <h2 id="say-title" class="speak-title">Just say it.</h2>
+        <p class="speak-line" id="speak-line">Lunch with Aisyah on Saturday at 12:30 at Bangsar Village</p>
+        <div class="speak-wave" id="speak-wave" aria-hidden="true"></div>
+        <div class="speak-card" id="speak-card">
+          <p class="speak-kind"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Looks like a plan. Save to Planner?</p>
+          <p class="speak-what">Lunch with Aisyah</p>
+          <ul><li>Saturday</li><li>12:30 PM</li><li>Bangsar Village</li><li>With Aisyah</li></ul>
         </div>
+        <p class="speak-foot">Your voice becomes text on your iPhone. The audio is never kept, and nothing is saved until you say so.</p>
+      </div>
+    </section>
 
-        <div class="say-board glass">
-          <div class="say-grid">
-            <div>
-              <p class="muted" id="try-label">Try one of these:</p>
-              <ul class="say-prompts" aria-labelledby="try-label">
-                <li><button type="button" data-i="0" aria-pressed="false">Lunch with Aisyah on Saturday at 12:30 at Bangsar</button></li>
-                <li><button type="button" data-i="1" aria-pressed="false">Remind me to pay the electricity bill by Friday</button></li>
-                <li><button type="button" data-i="2" aria-pressed="false">Ran 5 km at the lake this morning, felt great</button></li>
-                <li><button type="button" data-i="3" aria-pressed="false">Put this in my Recipes folder: sambal needs more belacan</button></li>
-              </ul>
+    <section class="inside" id="inside" aria-label="Inside DiaDiary">
+      <div class="inside-stage" id="stage" aria-hidden="true">
+        <div class="device">
+          <div class="screen">
+            <canvas id="genie"></canvas>
+          </div>
+        </div>
+      </div>
+      <div class="chapters">
+          <article class="chapter" data-key="todo">
+            <div class="chapter-copy">
+              <h2>Tick it off, wherever you are.</h2>
+              <p>Subtasks, repeats and priorities. A reminder when you arrive at the shop, not when you leave the house. Photograph a handwritten list and every line becomes a to-do.</p>
             </div>
-            <div class="say-stage" aria-live="polite">
-              <div class="transcript glass" id="transcript"><span class="heard" id="heard">Pick a line on the left to hear it.</span><span class="caret" aria-hidden="true"></span></div>
-              <div class="result glass" id="result" hidden>
-                <p class="where" id="where"></p>
-                <p class="title" id="r-title"></p>
-                <ul class="fields" id="fields"></ul>
-                <p class="ask">Nothing is saved until you tap Save.</p>
-              </div>
+            <div class="chapter-media">
+              <video muted loop playsinline preload="none" poster="assets/media/todo.jpg" aria-label="The To-do list: a task is ticked and moves to Completed."><source src="assets/media/todo.mp4" type="video/mp4"></video>
             </div>
-          </div>
-        </div>
+          </article>
+          <article class="chapter" data-key="planner">
+            <div class="chapter-copy">
+              <h2>See the day before it happens.</h2>
+              <p>Day, week, month, or every stop on a map. Your Apple Calendar sits alongside, and DiaDiary tells you when it is time to leave.</p>
+            </div>
+            <div class="chapter-media">
+              <video muted loop playsinline preload="none" poster="assets/media/planner.jpg" aria-label="The Planner moves from day to week to month, then shows the route on a map."><source src="assets/media/planner.mp4" type="video/mp4"></video>
+            </div>
+          </article>
+          <article class="chapter" data-key="journal">
+            <div class="chapter-copy">
+              <h2>A diary that keeps itself.</h2>
+              <p>Where you went, how you slept, the run before work, the things you finished. Come back in the evening and the day is already there, ready for your own words.</p>
+            </div>
+            <div class="chapter-media">
+              <video muted loop playsinline preload="none" poster="assets/media/journal.jpg" aria-label="The Journal timeline scrolls through a day, then shows it on a map."><source src="assets/media/journal.mp4" type="video/mp4"></video>
+            </div>
+          </article>
+          <article class="chapter" data-key="notes">
+            <div class="chapter-copy">
+              <h2>Everything else has a place.</h2>
+              <p>Folders of notes with checklists, tables, drawings, PDFs and maps inside. Speak a new one while you cook. Lock the private ones with Face ID.</p>
+            </div>
+            <div class="chapter-media">
+              <video muted loop playsinline preload="none" poster="assets/media/notes.jpg" aria-label="The Notes folders open to a trip note with a packing list and maps."><source src="assets/media/notes.mp4" type="video/mp4"></video>
+            </div>
+          </article>
       </div>
     </section>
 
-    <section aria-labelledby="sections-title">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 id="sections-title">Four sections and a Home that ties them together.</h2>
-          <p>Each one does a single job. Finish a to-do and it shows up in your journal. Add a plan and it lands on your calendar.</p>
+    <section class="moods" id="moods" aria-labelledby="moods-title">
+      <div class="moods-pin">
+        <h2 id="moods-title">Pick your paper.</h2>
+        <div class="moods-fan" id="fan">
+          <img src="assets/media/bg-midnight.jpg" alt="DiaDiary Home on the Midnight background" width="440" height="956" loading="lazy">
+          <img src="assets/media/bg-aurora.jpg" alt="DiaDiary Home on the Aurora background" width="440" height="956" loading="lazy">
+          <img src="assets/media/home.jpg" alt="DiaDiary Home on grid paper" width="440" height="956" loading="lazy">
+          <img src="assets/media/bg-sunset.jpg" alt="DiaDiary Home on the Sunset background" width="440" height="956" loading="lazy">
+          <img src="assets/media/bg-forest.jpg" alt="DiaDiary Home on the Forest background" width="440" height="956" loading="lazy">
         </div>
-        <div class="ruled">
-          <div class="ruled-row">
-            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m8 12.3 2.6 2.6L16.2 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>To-do</h3>
-            <p>What to do. Subtasks, priority, repeats, reminders by time or by place, and photos of what you need.</p>
-            <p class="example">Take a photo of a handwritten list and each line becomes a to-do. <q>Buy milk and bread</q>, ticked from the widget.</p>
-          </div>
-          <div class="ruled-row">
-            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Planner</h3>
-            <p>When to do it. A calendar of your plans next to your Apple Calendar, with a nudge when it's time to leave.</p>
-            <p class="example">Photograph a wedding invitation and the date, time and place are filled in for you to check.</p>
-          </div>
-          <div class="ruled-row">
-            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h11A2.5 2.5 0 0 1 19.5 6v14.5H6A2.5 2.5 0 0 1 3.5 18V6A2.5 2.5 0 0 1 6 3.5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 18A2.5 2.5 0 0 1 6 15.5h13.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Journal</h3>
-            <p>What happened. Built from where you went, your Apple Health sleep and workouts, and what you finished. Add your own words any time.</p>
-            <p class="example">At night it reads like a diary: <q>Gym at 7, lunch in Bangsar, 9,200 steps, slept 7 h 10 min.</q></p>
-          </div>
-          <div class="ruled-row">
-            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5h7l5.5 5.5v9.5A2 2 0 0 1 17.5 20.5h-10.5A2 2 0 0 1 5 18.5V5.5A2 2 0 0 1 7 3.5Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13.5 3.5V9h6M8.5 13h7M8.5 16.5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Notes</h3>
-            <p>Folders of rich notes, mostly spoken. Photos, scans, drawings, checklists, maps and PDFs live inside the note.</p>
-            <p class="example">Say <q>put this under Packing</q> and it goes exactly there. Lock a note with Face ID.</p>
-          </div>
-          <div class="ruled-row">
-            <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v8.5a1 1 0 0 1-1 1h-4.5V15h-5v5.5H5a1 1 0 0 1-1-1Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>Home</h3>
-            <p>Today at a glance, cards for each section you can resize and reorder, search across everything, and an Inbox for quick questions.</p>
-            <p class="example">Widgets, Control Centre, the Action Button and Siri all reach the same place.</p>
-          </div>
-        </div>
+        <p>Grid paper, six colours, or a photo of your own. The glass adjusts so you can always read it.</p>
       </div>
     </section>
 
-    <section class="privacy-band" id="privacy" aria-labelledby="privacy-title">
+    <section class="vault" id="privacy" aria-labelledby="privacy-title">
       <div class="wrap">
-        <div class="section-head">
-          <h2 id="privacy-title">Everything stays on your iPhone.</h2>
-          <p>There is no DiaDiary account and no DiaDiary server. Your diary is yours, so it lives with you.</p>
-          <p><a href="privacy/">Read the Privacy Notice</a></p>
-        </div>
-        <dl class="facts glass">
-          <div><dt>Your data</dt><dd>Stored on your iPhone. Nothing is sent to the developer, ever.</dd></div>
+        <h2 id="privacy-title">Nobody reads your diary. Not even us.</h2>
+        <p class="vault-lead">There is no DiaDiary account and no DiaDiary server, so there is nowhere for your days to go. They stay on your iPhone.</p>
+        <dl>
           <div><dt>Voice</dt><dd>Turned into text on your iPhone. The audio is never kept.</dd></div>
-          <div><dt>AI</dt><dd>Apple Intelligence, running on your iPhone. It always asks before it files anything.</dd></div>
+          <div><dt>AI</dt><dd>Apple Intelligence, running on your iPhone. It asks before it files anything.</dd></div>
           <div><dt>Backup</dt><dd>Optional, to your own iCloud. The developer can't see it.</dd></div>
-          <div><dt>Tracking</dt><dd>None. No analytics, no ads, no third-party code watching you.</dd></div>
-          <div><dt>Permissions</dt><dd>Location, Health, Calendar and the rest are optional. Every section works without them.</dd></div>
+          <div><dt>Tracking</dt><dd>None. No analytics, no ads, no third-party code.</dd></div>
         </dl>
+        <p><a href="privacy/">Read the Privacy Notice</a></p>
       </div>
     </section>
 
@@ -211,7 +199,20 @@
         </div>
       </div>
     </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <img src="assets/media/closing.jpg" alt="The woman from the film smiles at her phone in the bookstore." width="1920" height="1080" loading="lazy">
+      <div>
+        <h2 id="closing-title">“I'll go with DiaDiary, then.”</h2>
+        <a class="pill solid" href="https://www.instagram.com/dia.diary.app/" rel="me noopener" target="_blank">Follow the launch on Instagram</a>
+      </div>
+    </section>
   </main>
+
+  <dialog class="cinema" id="cinema" aria-label="The DiaDiary film">
+    <button type="button" class="pill clear" id="cinema-close">Close</button>
+    <video id="cinema-film" controls playsinline preload="none" poster="assets/media/film.jpg"><source src="assets/media/film.mp4" type="video/mp4"></video>
+  </dialog>
 
   <footer class="site-footer">
     <div class="wrap">
@@ -220,7 +221,7 @@
             <source srcset="assets/img/wordmark-light.svg" media="(prefers-color-scheme: dark)">
             <img src="assets/img/wordmark-ink.svg" alt="DiaDiary" width="776" height="203">
           </picture>
-        <p>Made in Malaysia by Thaqif Isa.</p>
+        <p>Made in Malaysia by Thaqif Isa. The actor, voices and music in the film are AI-generated; the app screens are real, with example data.</p>
       </div>
       <nav class="footer-links" aria-label="Footer">
         <a href="privacy/">Privacy Notice</a>
@@ -231,6 +232,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/say.js" defer></script>
+  <script src="assets/js/home.js" defer></script>
 </body>
 </html>
