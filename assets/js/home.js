@@ -12,6 +12,16 @@
   $("cinema-close").addEventListener("click", function () { cinema.close(); });
   cinema.addEventListener("close", function () { film.pause(); });
 
+  // Messages, watch and car clips run only while they can be seen
+  var spots = [].slice.call(document.querySelectorAll(".spot video"));
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) spots.forEach(function (v) { v.controls = true; });
+  else {
+    var seen = new IntersectionObserver(function (list) {
+      list.forEach(function (e) { if (e.isIntersecting) { var p = e.target.play(); if (p) p.catch(function () {}); } else e.target.pause(); });
+    }, { threshold: 0.35 });
+    spots.forEach(function (v) { seen.observe(v); });
+  }
+
   var narrow = matchMedia("(max-width: 860px)");  // words above the phone: they appear once they have passed it
   var reduce = matchMedia("(prefers-reduced-motion: reduce)");
   var genie = reduce.matches ? null : makeGenie($("genie"));

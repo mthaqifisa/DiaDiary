@@ -177,3 +177,27 @@ button.pill:active { transform: scale(0.97); }
   .speak-card { margin-top: 1.5rem; }
   .moods-fan { --open: 1; }
 }
+
+/* Messages, Apple Watch and CarPlay */
+.beyond .wrap { display: grid; gap: clamp(4rem, 12svh, 8rem); }
+.beyond h2 { text-align: center; }
+.spot { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; justify-items: center; }
+.spot:nth-of-type(even) .spot-copy { order: -1; }
+.spot-copy h3 { font-size: clamp(1.8rem, 1.2rem + 2.2vw, 2.9rem); letter-spacing: -0.03em; line-height: 1.06; }
+.spot-copy p { margin-top: 1rem; max-width: 30rem; font-size: var(--t-lead); line-height: 1.45; color: var(--slate); }
+.spot video { display: block; width: 100%; height: auto; }
+.spot-phone { height: min(70svh, 700px); aspect-ratio: 440 / 956; border-radius: 13% / 6%; box-shadow: 0 0 0 9px #11151b, 0 50px 80px -40px rgba(23, 32, 44, 0.7); overflow: hidden; }
+.spot-watch { width: min(62vw, 270px); }
+.spot-watch div { padding: 7%; border-radius: 30% / 25%; background: #0b0d11; box-shadow: 0 0 0 4px #59616d, 0 40px 60px -30px rgba(23, 32, 44, 0.7); }
+.spot-watch video { border-radius: 24% / 20%; }
+.spot-watch i { display: block; width: 62%; height: 74px; margin: 0 auto -4px; border-radius: 22px 22px 0 0; background: linear-gradient(90deg, #20242b, #383e48 50%, #20242b); }
+.spot-watch i:last-child { margin: -4px auto 0; border-radius: 0 0 22px 22px; }
+.spot-watch div { position: relative; z-index: 1; }
+.spot-car { width: 100%; max-width: 540px; padding: 12px; border-radius: 26px; background: #0d1117; box-shadow: 0 0 0 2px #59616d, 0 50px 80px -40px rgba(23, 32, 44, 0.7); }
+.spot-car video { border-radius: 15px; }
+@media (max-width: 860px) {
+  .spot { grid-template-columns: 1fr; text-align: center; }
+  .spot .spot-copy { order: -1; }
+  .spot-copy p { margin-inline: auto; }
+  .spot-phone { height: min(58svh, 560px); }
+}

@@ -24,6 +24,7 @@
       go(y(0.98), 1.5);
     });
     inside("shoulder", 0, 1.4); inside("shoulder", 0.1, 1.2); inside("shoulder", 0.75, 5); inside("shoulder", 1, 4);
+    [].slice.call(document.querySelectorAll(".spot")).forEach(function (s) { var b = box(s); go(b.top - (vh - b.h) / 2, 2); go(b.top - (vh - b.h) / 2 + 30, 7); });
     inside("moods", 0, 1.8); inside("moods", 0.75, 3.5); inside("moods", 1, 2.5);
     var sections = [].slice.call(document.querySelectorAll("#moods ~ section"));
     sections.forEach(function (s) {
