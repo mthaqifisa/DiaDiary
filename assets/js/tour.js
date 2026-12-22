@@ -15,7 +15,7 @@
     var box = function (e) { var r = e.getBoundingClientRect(); return { top: r.top + y0, h: r.height }; };
     var go = function (y, seconds) { stops.push([Math.min(Math.max(y, stops[stops.length - 1][0]), end), seconds, video]); video = null; };
     var inside = function (id, p, seconds) { var b = box(el(id)); go(b.top + p * (b.h - vh), seconds); };
-    inside("opening", 1, 3.5);
+    inside("opening", 1, 1.6);   // quick, so the tap visibly does something
     inside("say", 0, 1.6); inside("say", 0.58, 5); inside("say", 0.82, 1.8); inside("say", 1, 2.8);
     chapters.forEach(function (c) {
       var b = box(c), v = c.querySelector("video"), y = function (p) { return b.top + p * b.h - 0.75 * vh; };
@@ -39,7 +39,7 @@
   function place(t) {
     for (var i = 0; i < path.length; i++) {
       var s = path[i];
-      if (t < s.t + s.d) { var k = (t - s.t) / s.d; return { y: s.from + (s.to - s.from) * (s.d < 2.5 ? k * k * (3 - 2 * k) : k), leg: s }; }
+      if (t < s.t + s.d) { var k = (t - s.t) / s.d; return { y: s.from + (s.to - s.from) * (!i ? k * (2 - k) : s.d < 2.5 ? k * k * (3 - 2 * k) : k), leg: s }; }
     }
     return { y: path[path.length - 1].to, leg: null };
   }
