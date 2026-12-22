@@ -64,8 +64,28 @@
       wave.style.opacity = 1 - away;
     }
 
+    if (onScreen(shoulder)) lift();
     if (onScreen(moods)) fan.style.setProperty("--open", ease(0.02, 0.75, through(moods)).toFixed(4));
     if (genie) phone();
+  }
+
+  // Lock Screen cards: they sit exactly where they are on the phone, then lift off and land beside the words
+  var shoulder = $("shoulder"), lockPhone = $("shoulder-phone"), land = $("shoulder-land");
+  var cards = [].slice.call($("shoulder-cards").children), places = [[1413, 288], [1727, 196], [1948, 288]];
+  function lift() {
+    var p = through(shoulder), pin = shoulder.firstElementChild.getBoundingClientRect(), f = lockPhone.getBoundingClientRect(), l = land.getBoundingClientRect();
+    var s = f.width / 1206, big = narrow.matches ? f.width * 1.14 : Math.min(l.width, 1118 / 556 * 260), gap = 12, y = 0;
+    lockPhone.style.setProperty("--gone", ease(0.08, 0.16, p).toFixed(3));
+    cards.forEach(function (c, i) {
+      var k = ease(0.14 + i * 0.1, 0.52 + i * 0.1, p), w0 = 1118 * s, x0 = f.left + 43 * s, y0 = f.top + places[i][0] * s;
+      var h1 = places[i][1] * big / 1118, x1 = narrow.matches ? f.left + (f.width - big) / 2 : l.left, y1 = narrow.matches ? y0 - (2 - i) * 14 - 10 : l.top + y;
+      y += h1 + gap;
+      var w = w0 + (big - w0) * k, x = x0 + (x1 - x0) * k, top = y0 + (y1 - y0) * k - Math.sin(k * Math.PI) * 40;
+      c.style.width = big + "px";
+      c.style.transform = "translate(" + (x - pin.left).toFixed(1) + "px," + (top - pin.top).toFixed(1) + "px) scale(" + (w / big).toFixed(4) + ")";
+      c.style.setProperty("--up", k.toFixed(3));
+      c.style.opacity = ease(0.05, 0.08, p);
+    });
   }
 
   function phone() {

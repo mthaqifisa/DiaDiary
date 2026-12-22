@@ -85,6 +85,29 @@ button.pill:active { transform: scale(0.97); }
 .js .chapter-copy { opacity: var(--seen, 0); }
 
 /* Pick your paper */
+/* Lock Screen: the cards lift off the phone */
+.home .shoulder { padding: 5rem 1.25rem; }
+.shoulder-pin { display: grid; gap: 3rem; justify-items: center; align-items: center; max-width: 72rem; margin-inline: auto; }
+.shoulder-phone { position: relative; height: min(76svh, 760px); aspect-ratio: 1206 / 2622; border-radius: 13% / 6%; box-shadow: 0 0 0 9px #11151b, 0 50px 80px -40px rgba(23, 32, 44, 0.7); overflow: hidden; }
+.shoulder-phone img { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 1; }
+.shoulder-copy p { margin-top: 1rem; max-width: 32rem; font-size: var(--t-lead); line-height: 1.45; color: var(--slate); }
+.shoulder-cards, .shoulder-land { display: none; }
+.js .shoulder { height: 260svh; padding: 0; }
+.js .shoulder-pin { position: sticky; top: 0; height: 100svh; grid-template-columns: 1fr 1fr; padding: 4.5rem 1.25rem 2rem; }
+.js .shoulder-all { opacity: calc(1 - var(--gone, 0)); }
+.js .shoulder-copy { justify-self: start; width: 100%; }
+.js .shoulder-land { display: block; width: min(100%, 520px); height: 378px; margin-top: 2rem; }
+.js .shoulder-cards { display: block; position: absolute; inset: 0; pointer-events: none; }
+.shoulder-cards img { position: absolute; left: 0; top: 0; height: auto; transform-origin: 0 0; opacity: 0; border-radius: 6.4% / 25%; box-shadow: 0 calc(var(--up, 0) * 26px) calc(var(--up, 0) * 44px) -14px rgba(23, 32, 44, calc(var(--up, 0) * 0.65)); }
+.shoulder-cards img:nth-child(2) { border-radius: 6.4% / 36.5%; }
+@media (max-width: 860px) {
+  .js .shoulder-pin { grid-template-columns: 1fr; grid-template-rows: auto 1fr; gap: 1.6rem; text-align: center; }
+  .js .shoulder-copy { order: -1; justify-self: center; }
+  .js .shoulder-copy p { font-size: 1rem; margin: 0.6rem auto 0; }
+  .js .shoulder-land { display: none; }
+  .js .shoulder-phone { height: min(58svh, 620px); }
+}
+
 .home .moods { height: 190svh; }
 .moods-pin { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2.4rem; padding: 4rem 1.25rem 1.5rem; text-align: center; overflow: hidden; }
 .moods-pin p { max-width: 30rem; color: var(--slate); }
