@@ -118,6 +118,21 @@ button.pill:active { transform: scale(0.97); }
 .moods-fan img:nth-child(4) { --i: 1; } .moods-fan img:nth-child(5) { --i: 2; }
 .moods-fan img:nth-child(2), .moods-fan img:nth-child(4) { z-index: 2; }
 
+/* The tour: the page scrolls itself */
+.tour-start, .tour { display: none; }
+.can-tour .tour-start { display: inline-flex; }
+.can-tour .tour {
+  position: fixed; z-index: 20; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 0.55rem;
+  min-height: 48px; padding: 0 1.1rem 0 0.7rem; border: 1px solid var(--glass-edge); border-radius: 999px; background: var(--glass); color: var(--ink);
+  -webkit-backdrop-filter: blur(22px) saturate(1.6); backdrop-filter: blur(22px) saturate(1.6); font: 600 var(--t-small)/1 inherit; font-family: inherit; cursor: pointer; transition: opacity 0.25s, visibility 0.25s;
+}
+.can-tour .tour.out { opacity: 0; visibility: hidden; }
+.tour svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.tour .ring { stroke-width: 1.6; stroke-dasharray: var(--done, 0) 1; transform: rotate(-90deg); transform-origin: center; }
+.tour .hold, .tour.playing .go { display: none; }
+.tour.playing .hold { display: inline; }
+@media (max-width: 860px) { .can-tour .tour.playing { padding-inline: 0.5rem; } .tour.playing span { display: none; } }
+
 /* Privacy */
 .home .vault { background: #17202c; color: #eef2f7; padding-block: clamp(5rem, 14svh, 9rem); --focus: #9cc2ff; }
 .vault h2 { max-width: 15ch; font-size: clamp(2.6rem, 1.2rem + 5.4vw, 5.6rem); }

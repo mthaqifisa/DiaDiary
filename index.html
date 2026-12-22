@@ -50,6 +50,7 @@
           <p>To-dos, plans, a journal that fills itself in, and notes. One app for iPhone and iPad.</p>
           <div class="opening-actions">
             <button type="button" class="pill solid" id="watch"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.2v13.6c0 .8.9 1.3 1.5.8l10-6.8a1 1 0 0 0 0-1.6l-10-6.8A1 1 0 0 0 8 5.2Z"/></svg>Watch with sound</button>
+            <button type="button" class="pill clear tour-start" id="tour-start"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v15m-6-6 6 6 6-6"/></svg>Sit back, we'll take you through</button>
             <span class="pill clear"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1ZM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.5Z"/></svg>Coming to the App Store</span>
           </div>
         </div>
@@ -59,12 +60,12 @@
     <section class="speak" id="say" aria-labelledby="say-title">
       <div class="speak-pin">
         <h2 id="say-title" class="speak-title">Just say it.</h2>
-        <p class="speak-line" id="speak-line">Lunch with Aisyah on Saturday at 12:30 at Bangsar Village</p>
+        <p class="speak-line" id="speak-line">Lunch with Ain on Saturday at 12:30 at Bangsar Village</p>
         <div class="speak-wave" id="speak-wave" aria-hidden="true"></div>
         <div class="speak-card" id="speak-card">
           <p class="speak-kind"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 10h17M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Looks like a plan. Save to Planner?</p>
-          <p class="speak-what">Lunch with Aisyah</p>
-          <ul><li>Saturday</li><li>12:30 PM</li><li>Bangsar Village</li><li>With Aisyah</li></ul>
+          <p class="speak-what">Lunch with Ain</p>
+          <ul><li>Saturday</li><li>12:30 PM</li><li>Bangsar Village</li><li>With Ain</li></ul>
         </div>
         <p class="speak-foot">Your voice becomes text on your iPhone. The audio is never kept, and nothing is saved until you say so.</p>
       </div>
@@ -122,7 +123,7 @@
       <div class="shoulder-pin">
         <div class="shoulder-phone" id="shoulder-phone">
           <img src="assets/media/lock-empty.jpg" alt="" width="660" height="1434" loading="lazy">
-          <img class="shoulder-all" src="assets/media/lock.jpg" alt="An iPhone Lock Screen with three DiaDiary cards: Time to leave, Buy groceries for the week, and Did you go to Lunch with Aisyah?" width="660" height="1434" loading="lazy">
+          <img class="shoulder-all" src="assets/media/lock.jpg" alt="An iPhone Lock Screen with three DiaDiary cards: Time to leave, Buy groceries for the week, and Did you go to Lunch with Ain?" width="660" height="1434" loading="lazy">
         </div>
         <div class="shoulder-copy">
           <h2 id="shoulder-title">It taps you on the shoulder.</h2>
@@ -227,6 +228,8 @@
     </section>
   </main>
 
+  <button type="button" class="tour out" id="tour"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="ring" cx="12" cy="12" r="10.5" pathLength="1"/><path class="go" d="M12 7v9.5m-4-4 4 4 4-4"/><path class="hold" d="M9.7 8.5v7m4.6-7v7"/></svg><span>Scroll for me</span></button>
+
   <dialog class="cinema" id="cinema" aria-label="The DiaDiary film">
     <button type="button" class="pill clear" id="cinema-close">Close</button>
     <video id="cinema-film" controls playsinline preload="none" poster="assets/media/film.jpg"><source src="assets/media/film.mp4" type="video/mp4"></video>
@@ -251,5 +254,7 @@
   </footer>
 
   <script src="assets/js/home.js" defer></script>
+
+  <script src="assets/js/tour.js" defer></script>
 </body>
 </html>
